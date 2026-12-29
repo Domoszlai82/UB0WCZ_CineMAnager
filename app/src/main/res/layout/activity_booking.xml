@@ -1,0 +1,251 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#11141B"
+    android:padding="16dp">
+
+    <!-- Fejléc -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/menu_button"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:text="‹"
+            android:textSize="28sp"
+            android:textColor="#E7B85B"
+            android:contentDescription="Vissza" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:text="Helyfoglalás"
+            android:textColor="#E7B85B"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Görgethető tartalom -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="vertical"
+        android:fadeScrollbars="false"
+        android:scrollbarSize="5dp"
+        android:scrollbarThumbVertical="@drawable/scrollbar_thumb">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp">
+
+            <!-- Dátum kiválasztása -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Vetítés dátuma"
+                android:textColor="#B1B5BF"
+                android:textSize="14sp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnBookingDate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/menu_button"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null"
+                android:text="Dátum kiválasztása"
+                android:textAllCaps="false"
+                android:textColor="#E7B85B"
+                android:textSize="16sp" />
+
+            <!-- Vetítés kiválasztása -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Vetítés kiválasztása"
+                android:textColor="#B1B5BF"
+                android:textSize="14sp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSelectScreening"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/menu_button"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null"
+                android:text="Vetítés kiválasztása"
+                android:textAllCaps="false"
+                android:textColor="#E7B85B"
+                android:textSize="16sp" />
+
+            <!-- Vetítés adatai -->
+            <TextView
+                android:id="@+id/tvScreeningDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Mozivászon -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:layout_marginTop="24dp"
+                android:background="#E7B85B" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="M O Z I V Á S Z O N"
+                android:textColor="#B1B5BF"
+                android:textSize="12sp" />
+
+            <!-- Ülőhelyek vízszintes görgetése -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fillViewport="true"
+                android:scrollbars="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/seatContainer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal" />
+
+            </HorizontalScrollView>
+
+            <!-- Színmagyarázat -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="■ Szabad"
+                    android:textColor="#81CBA5"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="■ Foglalt"
+                    android:textColor="#E58383"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="■ Kiválasztott"
+                    android:textColor="#E7B85B"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+            <!-- Elválasztó vonal -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:background="#454952" />
+
+            <!-- Szabad helyek -->
+            <TextView
+                android:id="@+id/tvSeatAvailability"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Szabad helyek: 0"
+                android:textColor="#81CBA5"
+                android:textSize="15sp" />
+
+            <!-- Kiválasztott helyek -->
+            <TextView
+                android:id="@+id/tvSelectedSeats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Kiválasztott helyek: nincs"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+
+            <!-- Jegyek száma -->
+            <TextView
+                android:id="@+id/tvTicketCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Jegyek száma: 0 db"
+                android:textColor="#B1B5BF"
+                android:textSize="15sp" />
+
+            <!-- Fizetendő összeg -->
+            <TextView
+                android:id="@+id/tvTotalPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:text="0 Ft"
+                android:textColor="#E7B85B"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <!-- Foglalás véglegesítése -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnConfirmBooking"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/menu_button"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null"
+                android:text="Foglalás véglegesítése"
+                android:textAllCaps="false"
+                android:textColor="#E7B85B"
+                android:textSize="17sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

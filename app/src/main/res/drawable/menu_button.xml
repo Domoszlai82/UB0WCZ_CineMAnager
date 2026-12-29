@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#40E7B85B">
+
+    <item>
+        <shape android:shape="rectangle">
+
+            <!-- Gomb háttérszíne -->
+            <solid android:color="#252A34" />
+
+            <!-- Lekerekített sarkok -->
+            <corners android:radius="14dp" />
+
+            <!-- Aranyszínű keret -->
+            <stroke
+                android:width="1dp"
+                android:color="#725C38" />
+
+        </shape>
+    </item>
+
+</ripple>

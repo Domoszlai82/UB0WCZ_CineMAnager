@@ -1,0 +1,52 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="hu.domoszlai.cinemamanager">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="CineMAnager"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CinemaManager">
+
+        <!-- Főmenü -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+        <!-- Filmadatbázis -->
+        <activity
+            android:name=".activities.MoviesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.ReservationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.BookingActivity"
+            android:exported="false" />
+
+        <!-- Mozitermek -->
+        <activity
+            android:name=".activities.HallsActivity"
+            android:exported="false" />
+
+        <!-- Moziműsor -->
+        <activity
+            android:name=".activities.ScreeningsActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
